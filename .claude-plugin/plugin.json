@@ -1,0 +1,21 @@
+{
+  "name": "juicepack",
+  "version": "0.1.0",
+  "description": "Audits game feel in a Unity project, action by action, for feedback that is missing, weak or overdone, and fixes it with the project's own tween library. Part of LudoGrade.",
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "homepage": "https://github.com/AntreasKouloumis/JuicePack",
+  "repository": "https://github.com/AntreasKouloumis/JuicePack",
+  "license": "MIT",
+  "keywords": [
+    "unity",
+    "game feel",
+    "juice",
+    "hitstop",
+    "screen shake",
+    "haptics",
+    "ludograde"
+  ]
+}
