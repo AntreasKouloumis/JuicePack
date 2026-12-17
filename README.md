@@ -42,7 +42,7 @@ Ask your agent why an action feels flat, or run `/juicepack` in Claude Code on o
 
 ## Status
 
-In development. Skill, references and package are in place; the flat-versus-juiced sample and its eval come next.
+In development. Skill, references and package are in place; the Flat Breakout sample is in place for the audit; the juiced version and the eval come next.
 
 ## License
 

@@ -17,5 +17,12 @@
     "name": "Antreas Kouloumis",
     "url": "https://www.antreaskouloumis.com"
   },
-  "documentationUrl": "https://github.com/AntreasKouloumis/JuicePack"
+  "documentationUrl": "https://github.com/AntreasKouloumis/JuicePack",
+  "samples": [
+    {
+      "displayName": "Flat Breakout",
+      "description": "Breakout with no game feel at all, the before scene for a JuicePack audit. Every player action is an event fixes can hook into.",
+      "path": "Samples~/FlatBreakout"
+    }
+  ]
 }
