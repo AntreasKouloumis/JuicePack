@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" width="96" alt="JuicePack"></p>
+
 # JuicePack
 
 Game feel audit for Unity, from hitstop to haptics.
